@@ -5,18 +5,20 @@
 
 Clinical research associates (CRAs) spend much of their week on document work: preparing monitoring visits, recording what sites said, writing deviation reports, CAPA plans and follow-up letters, and checking each one against the protocol, SOPs and institution requirements. Mira is a project-aware assistant that does this work with them, in a way that can be checked: every claim points to the exact document version and passage it came from, and nothing is approved, signed or sent by the AI.
 
-## What Mira does
+## What Mira does today
+
+All of the following is implemented and in use. Items marked † are not enabled in the public demo; see [docs/demo-access.md](docs/demo-access.md).
 
 | Area | What the CRA gets |
 |---|---|
 | **Project-aware assistant** | Ask about a project in plain Korean or English. Mira finds the relevant protocol, SOPs, templates and records itself, reads the originals and answers with claim-by-claim citations to exact document versions. |
 | **Operational records** | Contact logs, issues, actions, decisions and Q&A, proposed by Mira from notes or conversations and approved by the CRA. A project timeline, visit tracker and report deadlines computed from monitoring rules and a holiday calendar. |
 | **Clinical documents** | Protocol Deviation Report, CAPA plan, Note to File, monitoring visit report and follow-up letter, started from the record they concern. Mira proposes a brief; after the CRA approves it, a Writer agent produces a Word document and an independent Judge agent reviews it against the evidence. |
-| **Institution knowledge** | A connector to an institution-IRB information service brings the current rules, notices and forms posted on a site's institution boards into the conversation, pinned to the exact version that was used. |
+| **Institution knowledge** † | A connector to an institution-IRB information service brings the current rules, notices and forms posted on a site's institution boards into the conversation, pinned to the exact version that was used. |
 | **Exports** | A project workbook (XLSX) and per-list CSV files, including a protocol deviation log, generated deterministically from approved records (no AI in the export). |
 | **Collaboration** | Project and site roles, site-restricted visibility, shared review of drafts and Q&A between CRAs and project managers. |
 
-See [docs/features.md](docs/features.md) for details and [examples/](examples/) for synthetic inputs and outputs.
+Planned capabilities are listed separately in [docs/features.md](docs/features.md#planned-not-yet-available). See [docs/features.md](docs/features.md) for details and [examples/](examples/) for synthetic inputs and outputs.
 
 ## Try it
 

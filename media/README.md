@@ -1,3 +1,5 @@
 # Media
 
-_To be added: screenshots (project assistant with citations, issue → Note to File, brief approval, Judge findings, workbook export) and a short demo video recorded on the public demo environment with synthetic data._
+**Screenshots:** [docs/screenshots/](../docs/screenshots/README.md). These come from the public demo with synthetic data. The visitor's email is masked.
+
+**Demo video:** a link will be added here.
